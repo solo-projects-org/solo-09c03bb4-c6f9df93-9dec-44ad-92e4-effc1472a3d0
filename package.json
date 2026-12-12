@@ -1,0 +1,15 @@
+{
+  "name": "prelabel-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Streaming pre-annotation API for COCO scratch-detection rounds",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --experimental-sqlite --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --experimental-sqlite --disable-warning=ExperimentalWarning --test test/parser.test.js test/api.test.js",
+    "test:memory": "node --experimental-sqlite --disable-warning=ExperimentalWarning --expose-gc test/memory.test.js"
+  }
+}
